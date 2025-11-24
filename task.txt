@@ -1,0 +1,7 @@
+V nadaljevanju prejšnje naloge boste nadgradili svoj projekt z dodatnimi elementi, ki jih morate vključiti v README datoteko:
+
+    Vizija projekta: V dokumentaciji opišite vizijo vašega projekta. Na kratko predstavite namen aplikacije, kaj želite z njo doseči in komu je namenjena. Opis naj bo jasen in usmerjen k temu, kako bo aplikacija izboljšala določeno uporabniško izkušnjo ali rešila določen problem.
+
+    Besednjak: V dokumentaciji dodajte seznam pomembnih izrazov, ki jih uporabljate v projektu. Besednjak naj vključuje ključne termine, ki so specifični za vašo aplikacijo, in njihovo razlago, da bo vsak uporabnik hitro razumel pomen in funkcionalnosti.
+
+    Diagram primerov uporabe: Ustvarite jasen in pregleden diagram primerov uporabe za vašo aplikacijo, ki bo prikazoval glavne interakcije med uporabniki in sistemom. Diagram naj vključuje glavne funkcionalnosti aplikacije. Diagram dodajte v README datoteko. Diagram naj vključuje vsaj 8 primerov uporabe, vsaj 1 povezavo extend,  vsaj 1 include in vsaj 2 akterja. 
